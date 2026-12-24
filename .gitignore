@@ -1,0 +1,7 @@
+__pycache__/
+*.jsonl
+.env*
+longrun/
+handoffs/
+logs/
+fontes-locais/
